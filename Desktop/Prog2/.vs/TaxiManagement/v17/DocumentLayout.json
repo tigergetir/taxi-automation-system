@@ -1,0 +1,504 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|solutionrelative:taximanagement.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|solutionrelative:taximanagement.data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.data\\hashgen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|solutionrelative:taximanagement.data\\hashgen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.data\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|solutionrelative:taximanagement.data\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.data\\services\\taxiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|solutionrelative:taximanagement.data\\services\\taxiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.data\\services\\driverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|solutionrelative:taximanagement.data\\services\\driverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.data\\services\\shiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B2A6E6C-2723-482C-BEDF-04237127A420}|TaxiManagement.Data\\TaxiManagement.Data.csproj|solutionrelative:taximanagement.data\\services\\shiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\viewmodels\\taxidetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\viewmodels\\taxidetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\viewmodels\\adddriverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\viewmodels\\adddriverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA143BB5-EE3A-4728-B968-3FF48AD3A2D6}|TaxiManagement.Core\\TaxiManagement.Core.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.core\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA143BB5-EE3A-4728-B968-3FF48AD3A2D6}|TaxiManagement.Core\\TaxiManagement.Core.csproj|solutionrelative:taximanagement.core\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA143BB5-EE3A-4728-B968-3FF48AD3A2D6}|TaxiManagement.Core\\TaxiManagement.Core.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.core\\interfaces\\itaxiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA143BB5-EE3A-4728-B968-3FF48AD3A2D6}|TaxiManagement.Core\\TaxiManagement.Core.csproj|solutionrelative:taximanagement.core\\interfaces\\itaxiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA143BB5-EE3A-4728-B968-3FF48AD3A2D6}|TaxiManagement.Core\\TaxiManagement.Core.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.core\\interfaces\\idriverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA143BB5-EE3A-4728-B968-3FF48AD3A2D6}|TaxiManagement.Core\\TaxiManagement.Core.csproj|solutionrelative:taximanagement.core\\interfaces\\idriverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA143BB5-EE3A-4728-B968-3FF48AD3A2D6}|TaxiManagement.Core\\TaxiManagement.Core.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.core\\interfaces\\ishiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA143BB5-EE3A-4728-B968-3FF48AD3A2D6}|TaxiManagement.Core\\TaxiManagement.Core.csproj|solutionrelative:taximanagement.core\\interfaces\\ishiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\views\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\views\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\views\\taxilistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\views\\taxilistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\views\\userlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\views\\userlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\views\\driverdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\views\\driverdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\views\\shiftdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\views\\shiftdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\views\\driverlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\views\\driverlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\views\\shiftlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\views\\shiftlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\viewmodels\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\viewmodels\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CED4F-6401-48EB-B5E0-E065904EF35D}|TaxiManagement.Api\\TaxiManagement.Api.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC7CED4F-6401-48EB-B5E0-E065904EF35D}|TaxiManagement.Api\\TaxiManagement.Api.csproj|solutionrelative:taximanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CED4F-6401-48EB-B5E0-E065904EF35D}|TaxiManagement.Api\\TaxiManagement.Api.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CED4F-6401-48EB-B5E0-E065904EF35D}|TaxiManagement.Api\\TaxiManagement.Api.csproj|solutionrelative:taximanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|c:\\users\\kapla\\desktop\\prosadsad (1)\\prosadsad\\prog2\\taximanagement.maui\\taximanagement.maui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{521076CF-BAC4-4CC8-A7B4-1244BBC1A91E}|TaxiManagement.Maui\\TaxiManagement.Maui.csproj|solutionrelative:taximanagement.maui\\taximanagement.maui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\MainPage.xaml.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T17:35:01.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\App.xaml.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\App.xaml.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T17:34:10.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\AppShell.xaml.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T17:33:57.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HashGen.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\HashGen.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Data\\HashGen.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\HashGen.cs",
+              "RelativeToolTip": "TaxiManagement.Data\\HashGen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T14:39:47.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "TaxiManagement.Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T14:39:45.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShiftService.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\Services\\ShiftService.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Data\\Services\\ShiftService.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\Services\\ShiftService.cs",
+              "RelativeToolTip": "TaxiManagement.Data\\Services\\ShiftService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwBoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:04:24.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaxiService.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\Services\\TaxiService.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Data\\Services\\TaxiService.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\Services\\TaxiService.cs",
+              "RelativeToolTip": "TaxiManagement.Data\\Services\\TaxiService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:06:49.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Data\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\Services\\UserService.cs",
+              "RelativeToolTip": "TaxiManagement.Data\\Services\\UserService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:08:59.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:23:04.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\AppDbContext.cs",
+              "RelativeToolTip": "TaxiManagement.Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:59:56.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DriverService.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\Services\\DriverService.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Data\\Services\\DriverService.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Data\\Services\\DriverService.cs",
+              "RelativeToolTip": "TaxiManagement.Data\\Services\\DriverService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:14:57.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:55:00.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaxiDetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\TaxiDetailViewModel.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\ViewModels\\TaxiDetailViewModel.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\TaxiDetailViewModel.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\ViewModels\\TaxiDetailViewModel.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:56:16.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:20:54.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddDriverViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\AddDriverViewModel.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\ViewModels\\AddDriverViewModel.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\AddDriverViewModel.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\ViewModels\\AddDriverViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:56:39.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Core\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Core\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Core\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "TaxiManagement.Core\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:39:29.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ITaxiService.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Core\\Interfaces\\ITaxiService.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Core\\Interfaces\\ITaxiService.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Core\\Interfaces\\ITaxiService.cs",
+              "RelativeToolTip": "TaxiManagement.Core\\Interfaces\\ITaxiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:39:18.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IDriverService.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Core\\Interfaces\\IDriverService.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Core\\Interfaces\\IDriverService.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Core\\Interfaces\\IDriverService.cs",
+              "RelativeToolTip": "TaxiManagement.Core\\Interfaces\\IDriverService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:39:09.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IShiftService.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Core\\Interfaces\\IShiftService.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Core\\Interfaces\\IShiftService.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Core\\Interfaces\\IShiftService.cs",
+              "RelativeToolTip": "TaxiManagement.Core\\Interfaces\\IShiftService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:38:54.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DashboardPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\DashboardPage.xaml",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\Views\\DashboardPage.xaml",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\DashboardPage.xaml",
+              "RelativeToolTip": "TaxiManagement.Maui\\Views\\DashboardPage.xaml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T12:37:52.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DriverDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\DriverDetailPage.xaml",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\Views\\DriverDetailPage.xaml",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\DriverDetailPage.xaml",
+              "RelativeToolTip": "TaxiManagement.Maui\\Views\\DriverDetailPage.xaml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T12:34:06.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ShiftDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\ShiftDetailPage.xaml",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\Views\\ShiftDetailPage.xaml",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\ShiftDetailPage.xaml",
+              "RelativeToolTip": "TaxiManagement.Maui\\Views\\ShiftDetailPage.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACMAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T12:32:52.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TaxiListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\TaxiListPage.xaml",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\Views\\TaxiListPage.xaml",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\TaxiListPage.xaml",
+              "RelativeToolTip": "TaxiManagement.Maui\\Views\\TaxiListPage.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T12:32:24.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\UserListPage.xaml",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\Views\\UserListPage.xaml",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\UserListPage.xaml",
+              "RelativeToolTip": "TaxiManagement.Maui\\Views\\UserListPage.xaml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAC4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T12:30:37.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DriverListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\DriverListPage.xaml",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\Views\\DriverListPage.xaml",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\DriverListPage.xaml",
+              "RelativeToolTip": "TaxiManagement.Maui\\Views\\DriverListPage.xaml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAABIAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T12:29:56.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ShiftListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\ShiftListPage.xaml",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\Views\\ShiftListPage.xaml",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\Views\\ShiftListPage.xaml",
+              "RelativeToolTip": "TaxiManagement.Maui\\Views\\ShiftListPage.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T12:28:41.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ChangePasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\ChangePasswordViewModel.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\ViewModels\\ChangePasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\ViewModels\\ChangePasswordViewModel.cs",
+              "RelativeToolTip": "TaxiManagement.Maui\\ViewModels\\ChangePasswordViewModel.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:24:11.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "TaxiManagement.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Api\\appsettings.json",
+              "RelativeToolTip": "TaxiManagement.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-16T12:03:48.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Api\\Program.cs",
+              "RelativeDocumentMoniker": "TaxiManagement.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Api\\Program.cs",
+              "RelativeToolTip": "TaxiManagement.Api\\Program.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:57:12.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TaxiManagement.Maui.csproj",
+              "DocumentMoniker": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\TaxiManagement.Maui.csproj",
+              "RelativeDocumentMoniker": "TaxiManagement.Maui\\TaxiManagement.Maui.csproj",
+              "ToolTip": "C:\\Users\\kapla\\Desktop\\prosadsad (1)\\prosadsad\\Prog2\\TaxiManagement.Maui\\TaxiManagement.Maui.csproj",
+              "RelativeToolTip": "TaxiManagement.Maui\\TaxiManagement.Maui.csproj",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAABQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-16T11:53:32.538Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:views="clr-namespace:TaxiManagement.Maui.Views"
+       x:Class="TaxiManagement.Maui.AppShell"
+       Shell.FlyoutBehavior="Disabled"
+       BackgroundColor="#080D1A"
+       Shell.NavBarIsVisible="False"
+       Shell.TabBarBackgroundColor="#0D1526"
+       Shell.TabBarForegroundColor="#FFB800"
+       Shell.TabBarTitleColor="#FFB800"
+       Shell.TabBarUnselectedColor="#475569">
+
+    <!-- Login -->
+    <ShellContent
+        Title="Giriş"
+        ContentTemplate="{DataTemplate views:LoginPage}"
+        Route="login" />
+
+    <!-- Şoför Paneli (tek sayfa, tab bar yok) -->
+    <ShellContent
+        Title="Şoför Paneli"
+        ContentTemplate="{DataTemplate views:DriverDashboardPage}"
+        Route="driverdashboard" />
+
+    <!-- Ana Navigasyon (Admin/Operator) -->
+    <TabBar Route="main">
+        <Tab Title="Panel" Icon="home.png">
+            <ShellContent ContentTemplate="{DataTemplate views:DashboardPage}" Route="dashboard" />
+        </Tab>
+        <Tab Title="Araçlar" Icon="car.png">
+            <ShellContent ContentTemplate="{DataTemplate views:TaxiListPage}" Route="taxis" />
+        </Tab>
+        <Tab Title="Şoförler" Icon="driver.png">
+            <ShellContent ContentTemplate="{DataTemplate views:DriverListPage}" Route="drivers" />
+        </Tab>
+        <Tab Title="Vardiyalar" Icon="shift.png">
+            <ShellContent ContentTemplate="{DataTemplate views:ShiftListPage}" Route="shifts" />
+        </Tab>
+        <Tab Title="Kullanıcılar" Icon="users.png">
+            <ShellContent ContentTemplate="{DataTemplate views:UserListPage}" Route="users" />
+        </Tab>
+    </TabBar>
+
+</Shell>

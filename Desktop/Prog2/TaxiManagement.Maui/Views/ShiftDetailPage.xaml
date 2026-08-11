@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:TaxiManagement.Maui.ViewModels"
+             x:Class="TaxiManagement.Maui.Views.ShiftDetailPage"
+             Title="{Binding Title}"
+             BackgroundColor="#0A0F1E">
+
+    <ContentPage.BindingContext>
+        <vm:ShiftDetailViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="16" Padding="20" MaximumWidthRequest="500" HorizontalOptions="Center">
+            
+            <Label Text="{Binding Title}" FontSize="24" FontAttributes="Bold" TextColor="White" Margin="0,0,0,10" />
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                <VerticalStackLayout Grid.Column="0">
+                    <Label Text="Araç Seçimi *" TextColor="#9CA3AF" Margin="0,0,0,4" />
+                    <Picker ItemsSource="{Binding AvailableTaxis}" SelectedItem="{Binding SelectedTaxi}" ItemDisplayBinding="{Binding PlateNumber}" BackgroundColor="#1F2937" TextColor="White" />
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="Şoför Seçimi *" TextColor="#9CA3AF" Margin="0,0,0,4" />
+                    <Picker ItemsSource="{Binding AvailableDrivers}" SelectedItem="{Binding SelectedDriver}" ItemDisplayBinding="{Binding FullName}" BackgroundColor="#1F2937" TextColor="White" />
+                </VerticalStackLayout>
+            </Grid>
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                <VerticalStackLayout Grid.Column="0">
+                    <Label Text="Vardiya Tarihi *" TextColor="#9CA3AF" Margin="0,0,0,4" />
+                    <DatePicker Date="{Binding ShiftDate}" BackgroundColor="#1F2937" TextColor="White" />
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="Başlangıç Saati *" TextColor="#9CA3AF" Margin="0,0,0,4" />
+                    <TimePicker Time="{Binding StartTime}" BackgroundColor="#1F2937" TextColor="White" />
+                </VerticalStackLayout>
+            </Grid>
+
+            <HorizontalStackLayout Spacing="10" VerticalOptions="Center" Margin="0,5,0,0">
+                <CheckBox IsChecked="{Binding HasEndTime}" Color="#FACC15" />
+                <Label Text="Bitiş saatini belirle" TextColor="White" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <VerticalStackLayout IsVisible="{Binding HasEndTime}">
+                <Label Text="Bitiş Saati" TextColor="#9CA3AF" Margin="0,0,0,4" />
+                <TimePicker Time="{Binding EndTime}" BackgroundColor="#1F2937" TextColor="White" />
+            </VerticalStackLayout>
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                <VerticalStackLayout Grid.Column="0">
+                    <Label Text="Toplam Kazanç (₺)" TextColor="#9CA3AF" Margin="0,0,0,4" />
+                    <Entry Text="{Binding TotalIncomeText}" Keyboard="Numeric" BackgroundColor="#1F2937" TextColor="#10B981" />
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="Yakıt Gideri (₺)" TextColor="#9CA3AF" Margin="0,0,0,4" />
+                    <Entry Text="{Binding FuelExpenseText}" Keyboard="Numeric" BackgroundColor="#1F2937" TextColor="#EF4444" />
+                </VerticalStackLayout>
+            </Grid>
+
+            <VerticalStackLayout>
+                <Label Text="Notlar" TextColor="#9CA3AF" Margin="0,0,0,4" />
+                <Editor Text="{Binding Notes}" HeightRequest="80" BackgroundColor="#1F2937" TextColor="White" />
+            </VerticalStackLayout>
+
+            <Label Text="{Binding StatusMessage}" TextColor="#EF4444" FontSize="14" HorizontalOptions="Center" Margin="0,10,0,0" />
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="12" Margin="0,20,0,0">
+                <Button Grid.Column="0" Text="İptal" Command="{Binding CancelCommand}" BackgroundColor="#374151" TextColor="White" />
+                <Button Grid.Column="1" Text="✓ Kaydet" Command="{Binding SaveCommand}" BackgroundColor="#FACC15" TextColor="Black" FontAttributes="Bold" />
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

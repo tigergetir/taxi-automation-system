@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:TaxiManagement.Maui.ViewModels"
+             x:Class="TaxiManagement.Maui.Views.ShiftListPage"
+             Title="Vardiyalar"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="#0A0F1E">
+
+    <ContentPage.BindingContext>
+        <vm:ShiftListViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="Auto, *">
+        <!-- HEADER -->
+        <Border Grid.Row="0" BackgroundColor="#111827" Padding="24,18" StrokeThickness="0">
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Grid.Column="0" Spacing="4">
+                    <Label Text="📋 Vardiya Yönetimi" FontSize="22" FontAttributes="Bold" TextColor="White" />
+                    <Label Text="Vardiya kayıtlarını görüntüleyin ve düzenleyin" FontSize="13" TextColor="#9CA3AF" />
+                </VerticalStackLayout>
+                
+                <Button Grid.Column="1" Text="＋ Yeni Vardiya" Command="{Binding AddShiftCommand}" 
+                        BackgroundColor="#FACC15" TextColor="Black" FontAttributes="Bold" CornerRadius="8" Padding="16,0" />
+            </Grid>
+        </Border>
+
+        <!-- CONTENT -->
+        <Grid Grid.Row="1" RowDefinitions="Auto,*">
+            
+            <!-- FILTER -->
+            <Border Grid.Row="0" Margin="20,16,20,0" Padding="16" BackgroundColor="#111827" StrokeThickness="0">
+                <Grid ColumnDefinitions="*,*,*,Auto,Auto" ColumnSpacing="12">
+                    <DatePicker Grid.Column="0" Date="{Binding FilterDate}" BackgroundColor="#1F2937" TextColor="White" />
+                    <Picker Grid.Column="1" Title="Araç Seç" ItemsSource="{Binding AvailableTaxis}" SelectedItem="{Binding FilterTaxi}" ItemDisplayBinding="{Binding PlateNumber}" BackgroundColor="#1F2937" TextColor="White" />
+                    <Picker Grid.Column="2" Title="Şoför Seç" ItemsSource="{Binding AvailableDrivers}" SelectedItem="{Binding FilterDriver}" ItemDisplayBinding="{Binding FullName}" BackgroundColor="#1F2937" TextColor="White" />
+                    
+                    <Button Grid.Column="3" Text="Filtrele" Command="{Binding ApplyFilterCommand}" BackgroundColor="#FACC15" TextColor="Black" FontAttributes="Bold" />
+                    <Button Grid.Column="4" Text="Temizle" Command="{Binding ClearFilterCommand}" BackgroundColor="#374151" TextColor="White" />
+                </Grid>
+            </Border>
+
+            <!-- LIST -->
+            <CollectionView Grid.Row="1" ItemsSource="{Binding Shifts}" Margin="20,16,20,20">
+                <CollectionView.EmptyView>
+                    <Label Text="Henüz vardiya bulunmuyor." TextColor="#9CA3AF" HorizontalOptions="Center" VerticalOptions="Center" Margin="0,50,0,0" />
+                </CollectionView.EmptyView>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border BackgroundColor="#111827" Padding="16" Margin="0,0,0,10" StrokeThickness="0">
+                            <Grid ColumnDefinitions="Auto,*,Auto,Auto,Auto" ColumnSpacing="16">
+                                
+                                <VerticalStackLayout Grid.Column="0" VerticalOptions="Center" WidthRequest="60">
+                                    <Label Text="{Binding ShiftDate, StringFormat='{0:dd}'}" FontSize="22" FontAttributes="Bold" TextColor="#10B981" HorizontalOptions="Center" />
+                                    <Label Text="{Binding ShiftDate, StringFormat='{0:MMM}'}" FontSize="12" TextColor="#9CA3AF" HorizontalOptions="Center" />
+                                </VerticalStackLayout>
+                                
+                                <VerticalStackLayout Grid.Column="1" VerticalOptions="Center">
+                                    <HorizontalStackLayout Spacing="8">
+                                        <Label Text="{Binding StartTime, StringFormat='{0:hh\\:mm}'}" FontSize="16" FontAttributes="Bold" TextColor="White" />
+                                        <Label Text="-" TextColor="#9CA3AF" FontSize="16" />
+                                        <Label Text="{Binding EndTime, StringFormat='{0:hh\\:mm}'}" FontSize="16" FontAttributes="Bold" TextColor="White" />
+                                    </HorizontalStackLayout>
+                                    <HorizontalStackLayout Spacing="16">
+                                        <Label Text="{Binding Taxi.PlateNumber, StringFormat='🚕 {0}'}" TextColor="#9CA3AF" />
+                                        <Label Text="{Binding Driver.FullName, StringFormat='👤 {0}'}" TextColor="#9CA3AF" />
+                                    </HorizontalStackLayout>
+                                </VerticalStackLayout>
+
+                                <VerticalStackLayout Grid.Column="2" VerticalOptions="Center" Margin="0,0,16,0">
+                                    <Label Text="{Binding TotalIncome, StringFormat='₺{0:N0}'}" FontSize="16" FontAttributes="Bold" TextColor="#10B981" HorizontalOptions="End" />
+                                    <Label Text="{Binding FuelExpense, StringFormat='-₺{0:N0}'}" FontSize="12" TextColor="#EF4444" HorizontalOptions="End" />
+                                </VerticalStackLayout>
+                                
+                                <Button Grid.Column="3" Text="✏" Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ShiftListViewModel}}, Path=EditShiftCommand}" CommandParameter="{Binding .}" BackgroundColor="Transparent" TextColor="#3B82F6" FontSize="18" WidthRequest="40" HeightRequest="40" Margin="0,0,8,0" />
+                                <Button Grid.Column="4" Text="🗑" Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ShiftListViewModel}}, Path=DeleteShiftCommand}" CommandParameter="{Binding .}" BackgroundColor="Transparent" TextColor="#EF4444" FontSize="18" WidthRequest="40" HeightRequest="40" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </Grid>
+    </Grid>
+</ContentPage>

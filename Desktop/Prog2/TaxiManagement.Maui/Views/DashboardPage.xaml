@@ -1,0 +1,494 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:TaxiManagement.Maui.ViewModels"
+             x:Class="TaxiManagement.Maui.Views.DashboardPage"
+             Title=""
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BgPrimary}">
+
+    <ContentPage.BindingContext>
+        <vm:DashboardViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="Auto,*">
+        <!-- Arkaplan Resmi -->
+        <Image Source="map_background.png" Aspect="AspectFill" Opacity="0.4" Grid.RowSpan="2" />
+
+        <!-- ===== HEADER BAR ===== -->
+        <Border Grid.Row="0"
+                BackgroundColor="#0A101EAA"
+                Stroke="{StaticResource BorderPrimary}"
+                StrokeThickness="0,0,0,1"
+                StrokeShape="Rectangle"
+                Padding="28,16">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+
+                <!-- Logo + Başlık -->
+                <HorizontalStackLayout Grid.Column="0" Spacing="12" VerticalOptions="Center">
+                    <Border StrokeShape="RoundRectangle 10"
+                            BackgroundColor="#FFB80020"
+                            Stroke="#FFB80050"
+                            StrokeThickness="1"
+                            Padding="10">
+                        <Label Text="🚖" FontSize="22" VerticalOptions="Center" />
+                    </Border>
+                    <VerticalStackLayout VerticalOptions="Center" Spacing="2">
+                        <Label Text="TaxiFleet Pro"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource Gold}" />
+                        <Label Text="Filo Yönetim Merkezi"
+                               FontSize="11"
+                               TextColor="{StaticResource TextMuted}" />
+                    </VerticalStackLayout>
+                </HorizontalStackLayout>
+
+                <!-- Orta: Tarih -->
+                <VerticalStackLayout Grid.Column="1" HorizontalOptions="Center" VerticalOptions="Center" Spacing="2">
+                    <Label Text="{Binding CurrentDate}"
+                           FontSize="13"
+                           TextColor="{StaticResource TextSecondary}"
+                           HorizontalOptions="Center" />
+                </VerticalStackLayout>
+
+                <!-- Sağ: Kullanıcı + Çıkış -->
+                <HorizontalStackLayout Grid.Column="2" Spacing="16" VerticalOptions="Center">
+                    <VerticalStackLayout VerticalOptions="Center" Spacing="2" HorizontalOptions="End">
+                        <Label Text="{Binding WelcomeMessage}"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource TextPrimary}"
+                               HorizontalOptions="End" />
+                        <Label Text="Sistem Yöneticisi"
+                               FontSize="11"
+                               TextColor="{StaticResource TextMuted}"
+                               HorizontalOptions="End" />
+                    </VerticalStackLayout>
+
+                    <!-- Avatar -->
+                    <Border StrokeShape="RoundRectangle 24"
+                            BackgroundColor="{StaticResource Gold}"
+                            Stroke="Transparent"
+                            Padding="12,8">
+                        <Label Text="A"
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               TextColor="#0A0F1E"
+                               VerticalOptions="Center"
+                               HorizontalOptions="Center" />
+                    </Border>
+                </HorizontalStackLayout>
+            </Grid>
+        </Border>
+
+        <!-- ===== ANA İÇERİK ===== -->
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="0" Padding="28,24">
+
+                <!-- Sayfa Başlığı -->
+                <Label Text="Kontrol Paneli"
+                       FontSize="26"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource TextPrimary}"
+                       Margin="0,0,0,4" />
+                <Label Text="Filoyu gerçek zamanlı takip edin"
+                       FontSize="14"
+                       TextColor="{StaticResource TextSecondary}"
+                       Margin="0,0,0,28" />
+
+                <!-- ===== STAT KARTLARI ===== -->
+                <Grid ColumnDefinitions="*,*,*,*" ColumnSpacing="16" Margin="0,0,0,28">
+
+                    <!-- Kart 1: Vardiya -->
+                    <Border Grid.Column="0"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1"
+                            Padding="20,18">
+                        <VerticalStackLayout Spacing="12">
+                            <HorizontalStackLayout Spacing="10">
+                                <Border StrokeShape="RoundRectangle 8"
+                                        BackgroundColor="#00D4FF15"
+                                        Stroke="Transparent"
+                                        Padding="8">
+                                    <Label Text="📋" FontSize="18" />
+                                </Border>
+                                <Label Text="Bugünkü Vardiya"
+                                       FontSize="12"
+                                       TextColor="{StaticResource TextSecondary}"
+                                       VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                            <Label Text="{Binding TodayShiftCount}"
+                                   FontSize="36"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource Cyan}" />
+                            <BoxView HeightRequest="3"
+                                     WidthRequest="40"
+                                     BackgroundColor="{StaticResource Cyan}"
+                                     HorizontalOptions="Start"
+                                     CornerRadius="2" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Kart 2: Şoför -->
+                    <Border Grid.Column="1"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1"
+                            Padding="20,18">
+                        <VerticalStackLayout Spacing="12">
+                            <HorizontalStackLayout Spacing="10">
+                                <Border StrokeShape="RoundRectangle 8"
+                                        BackgroundColor="#FFB80015"
+                                        Stroke="Transparent"
+                                        Padding="8">
+                                    <Label Text="👤" FontSize="18" />
+                                </Border>
+                                <Label Text="Aktif Şoför"
+                                       FontSize="12"
+                                       TextColor="{StaticResource TextSecondary}"
+                                       VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                            <Label Text="{Binding TodayDriverCount}"
+                                   FontSize="36"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource Gold}" />
+                            <BoxView HeightRequest="3"
+                                     WidthRequest="40"
+                                     BackgroundColor="{StaticResource Gold}"
+                                     HorizontalOptions="Start"
+                                     CornerRadius="2" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Kart 3: Toplam Gelir -->
+                    <Border Grid.Column="2"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1"
+                            Padding="20,18">
+                        <VerticalStackLayout Spacing="12">
+                            <HorizontalStackLayout Spacing="10">
+                                <Border StrokeShape="RoundRectangle 8"
+                                        BackgroundColor="#10B98115"
+                                        Stroke="Transparent"
+                                        Padding="8">
+                                    <Label Text="💰" FontSize="18" />
+                                </Border>
+                                <Label Text="Günlük Kazanç"
+                                       FontSize="12"
+                                       TextColor="{StaticResource TextSecondary}"
+                                       VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                            <Label Text="{Binding TodayTotalIncome, StringFormat='₺{0:N0}'}"
+                                   FontSize="28"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource StatusGreen}" />
+                            <BoxView HeightRequest="3"
+                                     WidthRequest="40"
+                                     BackgroundColor="{StaticResource StatusGreen}"
+                                     HorizontalOptions="Start"
+                                     CornerRadius="2" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Kart 4: Net Gelir -->
+                    <Border Grid.Column="3"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1"
+                            Padding="20,18">
+                        <VerticalStackLayout Spacing="12">
+                            <HorizontalStackLayout Spacing="10">
+                                <Border StrokeShape="RoundRectangle 8"
+                                        BackgroundColor="#7C3AED15"
+                                        Stroke="Transparent"
+                                        Padding="8">
+                                    <Label Text="📊" FontSize="18" />
+                                </Border>
+                                <Label Text="Net Gelir"
+                                       FontSize="12"
+                                       TextColor="{StaticResource TextSecondary}"
+                                       VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                            <Label Text="{Binding TodayNetIncome, StringFormat='₺{0:N0}'}"
+                                   FontSize="28"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource VioletLight}" />
+                            <BoxView HeightRequest="3"
+                                     WidthRequest="40"
+                                     BackgroundColor="{StaticResource Violet}"
+                                     HorizontalOptions="Start"
+                                     CornerRadius="2" />
+                        </VerticalStackLayout>
+                    </Border>
+                </Grid>
+
+                <!-- ===== İKİNCİ SATIR: Gider + Araç Sayısı ===== -->
+                <Grid ColumnDefinitions="*,*,*" ColumnSpacing="16" Margin="0,0,0,32">
+
+                    <!-- Yakıt Gideri -->
+                    <Border Grid.Column="0"
+                            StrokeShape="RoundRectangle 14"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1"
+                            Padding="18,14">
+                        <HorizontalStackLayout Spacing="14">
+                            <Label Text="⛽" FontSize="28" VerticalOptions="Center" />
+                            <VerticalStackLayout VerticalOptions="Center" Spacing="4">
+                                <Label Text="Yakıt Gideri"
+                                       FontSize="12"
+                                       TextColor="{StaticResource TextMuted}" />
+                                <Label Text="{Binding TodayTotalExpense, StringFormat='₺{0:N0}'}"
+                                       FontSize="20"
+                                       FontAttributes="Bold"
+                                       TextColor="{StaticResource StatusRed}" />
+                            </VerticalStackLayout>
+                        </HorizontalStackLayout>
+                    </Border>
+
+                    <!-- Aktif Araç -->
+                    <Border Grid.Column="1"
+                            StrokeShape="RoundRectangle 14"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1"
+                            Padding="18,14">
+                        <HorizontalStackLayout Spacing="14">
+                            <Label Text="🚕" FontSize="28" VerticalOptions="Center" />
+                            <VerticalStackLayout VerticalOptions="Center" Spacing="4">
+                                <Label Text="Aktif Araç"
+                                       FontSize="12"
+                                       TextColor="{StaticResource TextMuted}" />
+                                <Label Text="{Binding TodayTaxiCount}"
+                                       FontSize="20"
+                                       FontAttributes="Bold"
+                                       TextColor="{StaticResource Cyan}" />
+                            </VerticalStackLayout>
+                        </HorizontalStackLayout>
+                    </Border>
+
+                    <!-- Aylık Kazanç -->
+                    <Border Grid.Column="2"
+                            StrokeShape="RoundRectangle 14"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1"
+                            Padding="18,14">
+                        <HorizontalStackLayout Spacing="14">
+                            <Label Text="📅" FontSize="28" VerticalOptions="Center" />
+                            <VerticalStackLayout VerticalOptions="Center" Spacing="4">
+                                <Label Text="Aylık Kazanç"
+                                       FontSize="12"
+                                       TextColor="{StaticResource TextMuted}" />
+                                <Label Text="{Binding MonthlyTotalIncome, StringFormat='₺{0:N0}'}"
+                                       FontSize="20"
+                                       FontAttributes="Bold"
+                                       TextColor="{StaticResource Gold}" />
+                            </VerticalStackLayout>
+                        </HorizontalStackLayout>
+                    </Border>
+                </Grid>
+
+                <!-- ===== HIZLI ERİŞİM ===== -->
+                <Label Text="Hızlı Erişim"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource TextPrimary}"
+                       Margin="0,0,0,16" />
+
+                <Grid ColumnDefinitions="*,*,*" RowDefinitions="Auto,Auto"
+                      ColumnSpacing="16" RowSpacing="16"
+                      Margin="0,0,0,28">
+
+                    <!-- Araçlar -->
+                    <Border Grid.Row="0" Grid.Column="0"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding NavigateToTaxisCommand}" />
+                        </Border.GestureRecognizers>
+                        <VerticalStackLayout Spacing="12" Padding="20" HorizontalOptions="Center">
+                            <Border StrokeShape="RoundRectangle 12"
+                                    BackgroundColor="#00D4FF15"
+                                    Stroke="{StaticResource BorderPrimary}"
+                                    Padding="14"
+                                    HorizontalOptions="Center">
+                                <Label Text="🚕" FontSize="28" HorizontalOptions="Center" />
+                            </Border>
+                            <Label Text="Araçlar"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource TextPrimary}"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Filo yönetimi"
+                                   FontSize="12"
+                                   TextColor="{StaticResource TextMuted}"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Şoförler -->
+                    <Border Grid.Row="0" Grid.Column="1"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding NavigateToDriversCommand}" />
+                        </Border.GestureRecognizers>
+                        <VerticalStackLayout Spacing="12" Padding="20" HorizontalOptions="Center">
+                            <Border StrokeShape="RoundRectangle 12"
+                                    BackgroundColor="#FFB80015"
+                                    Stroke="{StaticResource BorderPrimary}"
+                                    Padding="14"
+                                    HorizontalOptions="Center">
+                                <Label Text="👤" FontSize="28" HorizontalOptions="Center" />
+                            </Border>
+                            <Label Text="Şoförler"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource TextPrimary}"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Sürücü yönetimi"
+                                   FontSize="12"
+                                   TextColor="{StaticResource TextMuted}"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Vardiyalar -->
+                    <Border Grid.Row="0" Grid.Column="2"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding NavigateToShiftsCommand}" />
+                        </Border.GestureRecognizers>
+                        <VerticalStackLayout Spacing="12" Padding="20" HorizontalOptions="Center">
+                            <Border StrokeShape="RoundRectangle 12"
+                                    BackgroundColor="#10B98115"
+                                    Stroke="{StaticResource BorderPrimary}"
+                                    Padding="14"
+                                    HorizontalOptions="Center">
+                                <Label Text="📋" FontSize="28" HorizontalOptions="Center" />
+                            </Border>
+                            <Label Text="Vardiyalar"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource TextPrimary}"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Çalışma takibi"
+                                   FontSize="12"
+                                   TextColor="{StaticResource TextMuted}"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Kullanıcılar -->
+                    <Border Grid.Row="1" Grid.Column="0"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding NavigateToUsersCommand}" />
+                        </Border.GestureRecognizers>
+                        <VerticalStackLayout Spacing="12" Padding="20" HorizontalOptions="Center">
+                            <Border StrokeShape="RoundRectangle 12"
+                                    BackgroundColor="#7C3AED15"
+                                    Stroke="{StaticResource BorderPrimary}"
+                                    Padding="14"
+                                    HorizontalOptions="Center">
+                                <Label Text="👥" FontSize="28" HorizontalOptions="Center" />
+                            </Border>
+                            <Label Text="Kullanıcılar"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource TextPrimary}"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Erişim yönetimi"
+                                   FontSize="12"
+                                   TextColor="{StaticResource TextMuted}"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Şifre Değiştir -->
+                    <Border Grid.Row="1" Grid.Column="1"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#111B2C80"
+                            Stroke="{StaticResource BorderPrimary}"
+                            StrokeThickness="1">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding NavigateToChangePasswordCommand}" />
+                        </Border.GestureRecognizers>
+                        <VerticalStackLayout Spacing="12" Padding="20" HorizontalOptions="Center">
+                            <Border StrokeShape="RoundRectangle 12"
+                                    BackgroundColor="#F59E0B15"
+                                    Stroke="{StaticResource BorderPrimary}"
+                                    Padding="14"
+                                    HorizontalOptions="Center">
+                                <Label Text="🔑" FontSize="28" HorizontalOptions="Center" />
+                            </Border>
+                            <Label Text="Şifre Değiştir"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource TextPrimary}"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Güvenlik ayarları"
+                                   FontSize="12"
+                                   TextColor="{StaticResource TextMuted}"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Çıkış -->
+                    <Border Grid.Row="1" Grid.Column="2"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="#EF444410"
+                            Stroke="#EF444430"
+                            StrokeThickness="1">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding LogoutCommand}" />
+                        </Border.GestureRecognizers>
+                        <VerticalStackLayout Spacing="12" Padding="20" HorizontalOptions="Center">
+                            <Border StrokeShape="RoundRectangle 12"
+                                    BackgroundColor="#EF444415"
+                                    Stroke="Transparent"
+                                    Padding="14"
+                                    HorizontalOptions="Center">
+                                <Label Text="🚪" FontSize="28" HorizontalOptions="Center" />
+                            </Border>
+                            <Label Text="Çıkış Yap"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource StatusRed}"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Oturumu kapat"
+                                   FontSize="12"
+                                   TextColor="{StaticResource TextMuted}"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Border>
+                </Grid>
+
+                <!-- Loading indikatör -->
+                <ActivityIndicator IsRunning="{Binding IsBusy}"
+                                   IsVisible="{Binding IsBusy}"
+                                   Color="{StaticResource Gold}"
+                                   HorizontalOptions="Center" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

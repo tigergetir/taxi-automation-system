@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:TaxiManagement.Maui.ViewModels"
+             x:Class="TaxiManagement.Maui.Views.LoginPage"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BgPrimary}">
+
+    <ContentPage.BindingContext>
+        <vm:LoginViewModel />
+    </ContentPage.BindingContext>
+
+    <!-- Ana Grid: Sol panel (marka) + Sağ panel (form) -->
+    <Grid ColumnDefinitions="*,Auto" HorizontalOptions="Fill" VerticalOptions="Fill">
+
+        <!-- SOL PANEL — Marka / Tanıtım -->
+        <Grid Grid.Column="0" BackgroundColor="#0A101E">
+
+            <!-- Arkaplan Resmi -->
+            <Image Source="map_background.png" Aspect="AspectFill" Opacity="0.3" HorizontalOptions="Fill" VerticalOptions="Fill" />
+            <!-- Daha koyu bir overlay ile metinlerin okunabilirliğini artırıyoruz -->
+            <BoxView BackgroundColor="#0A101EF0" HorizontalOptions="Fill" VerticalOptions="Fill" />
+
+            <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center"
+                                 Spacing="24" Padding="60">
+
+                <!-- Logo area -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="#111B2C80"
+                        Stroke="{StaticResource BorderPrimary}"
+                        StrokeThickness="1"
+                        Padding="28"
+                        HorizontalOptions="Center">
+                    <Label Text="🚖"
+                           FontSize="64"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center" />
+                </Border>
+
+                <!-- Marka adı -->
+                <Label Text="TaxiFleet Pro"
+                       FontSize="40"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource Gold}"
+                       HorizontalOptions="Center"
+                       CharacterSpacing="2" />
+
+                <!-- Daha parlak metin rengi (TextPrimary) -->
+                <Label Text="Profesyonel Taksi Filo Yönetimi"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource TextPrimary}"
+                       HorizontalOptions="Center"
+                       HorizontalTextAlignment="Center" />
+
+                <!-- Ayırıcı çizgi -->
+                <BoxView HeightRequest="1"
+                         BackgroundColor="#FFB80050"
+                         WidthRequest="200"
+                         HorizontalOptions="Center" />
+
+                <!-- Özellikler listesi -->
+                <VerticalStackLayout Spacing="16">
+                    <HorizontalStackLayout Spacing="16">
+                        <Border StrokeShape="RoundRectangle 8"
+                                BackgroundColor="#10B98140"
+                                Stroke="Transparent"
+                                Padding="8,4">
+                            <Label Text="✓" TextColor="{StaticResource StatusGreen}" FontSize="12" FontAttributes="Bold" />
+                        </Border>
+                        <Label Text="Gerçek zamanlı filo takibi"
+                               TextColor="{StaticResource TextPrimary}"
+                               FontSize="15"
+                               VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="16">
+                        <Border StrokeShape="RoundRectangle 8"
+                                BackgroundColor="#10B98140"
+                                Stroke="Transparent"
+                                Padding="8,4">
+                            <Label Text="✓" TextColor="{StaticResource StatusGreen}" FontSize="12" FontAttributes="Bold" />
+                        </Border>
+                        <Label Text="Gelişmiş vardiya yönetimi"
+                               TextColor="{StaticResource TextPrimary}"
+                               FontSize="15"
+                               VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="16">
+                        <Border StrokeShape="RoundRectangle 8"
+                                BackgroundColor="#10B98140"
+                                Stroke="Transparent"
+                                Padding="8,4">
+                            <Label Text="✓" TextColor="{StaticResource StatusGreen}" FontSize="12" FontAttributes="Bold" />
+                        </Border>
+                        <Label Text="Detaylı gelir/gider analizi"
+                               TextColor="{StaticResource TextPrimary}"
+                               FontSize="15"
+                               VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+
+                <!-- Alt bilgi -->
+                <Label Text="v2.0 © 2025 TaxiFleet"
+                       TextColor="{StaticResource TextSecondary}"
+                       FontSize="13"
+                       HorizontalOptions="Center"
+                       Margin="0,20,0,0" />
+            </VerticalStackLayout>
+        </Grid>
+
+        <!-- SAĞ PANEL — Login Formu -->
+        <Grid Grid.Column="1"
+              BackgroundColor="{StaticResource BgPrimary}"
+              WidthRequest="460">
+
+            <!-- Sağ taraf arka plan efekti -->
+            <BoxView BackgroundColor="#00D4FF04"
+                     HorizontalOptions="Fill"
+                     VerticalOptions="Fill" />
+
+            <VerticalStackLayout VerticalOptions="Center"
+                                 HorizontalOptions="Fill"
+                                 Spacing="0"
+                                 Padding="50">
+
+                <!-- Üst başlık -->
+                <Label Text="Hoş Geldiniz"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource TextPrimary}"
+                       Margin="0,0,0,8" />
+                <Label Text="Hesabınıza giriş yapın"
+                       FontSize="15"
+                       TextColor="{StaticResource TextSecondary}"
+                       Margin="0,0,0,40" />
+
+                <!-- Kullanıcı Adı Label -->
+                <Label Text="Kullanıcı Adı"
+                       FontSize="13"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource TextSecondary}"
+                       Margin="0,0,0,8" />
+
+                <!-- Kullanıcı Adı Input -->
+                <Border StrokeShape="RoundRectangle 12"
+                        BackgroundColor="{StaticResource BgInput}"
+                        Stroke="{StaticResource BorderPrimary}"
+                        StrokeThickness="1.5"
+                        Padding="18,4"
+                        Margin="0,0,0,20">
+                    <Grid ColumnDefinitions="Auto,*">
+                        <Label Grid.Column="0"
+                               Text="👤"
+                               FontSize="18"
+                               VerticalOptions="Center"
+                               Margin="0,0,12,0" />
+                        <Entry Grid.Column="1"
+                               Placeholder="kullanıcı adınızı girin"
+                               PlaceholderColor="{StaticResource TextMuted}"
+                               TextColor="{StaticResource TextPrimary}"
+                               Text="{Binding Username}"
+                               FontSize="15"
+                               ReturnType="Next"
+                               BackgroundColor="Transparent"
+                               HeightRequest="48" />
+                    </Grid>
+                </Border>
+
+                <!-- Şifre Label -->
+                <Label Text="Şifre"
+                       FontSize="13"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource TextSecondary}"
+                       Margin="0,0,0,8" />
+
+                <!-- Şifre Input -->
+                <Border StrokeShape="RoundRectangle 12"
+                        BackgroundColor="{StaticResource BgInput}"
+                        Stroke="{StaticResource BorderPrimary}"
+                        StrokeThickness="1.5"
+                        Padding="18,4"
+                        Margin="0,0,0,8">
+                    <Grid ColumnDefinitions="Auto,*">
+                        <Label Grid.Column="0"
+                               Text="🔒"
+                               FontSize="18"
+                               VerticalOptions="Center"
+                               Margin="0,0,12,0" />
+                        <Entry Grid.Column="1"
+                               Placeholder="şifrenizi girin"
+                               PlaceholderColor="{StaticResource TextMuted}"
+                               TextColor="{StaticResource TextPrimary}"
+                               Text="{Binding Password}"
+                               IsPassword="True"
+                               FontSize="15"
+                               ReturnType="Done"
+                               BackgroundColor="Transparent"
+                               HeightRequest="48" />
+                    </Grid>
+                </Border>
+
+                <!-- Hata Mesajı -->
+                <Border StrokeShape="RoundRectangle 8"
+                        BackgroundColor="#EF444420"
+                        Stroke="#EF444440"
+                        StrokeThickness="1"
+                        Padding="12,8"
+                        Margin="0,4,0,16"
+                        IsVisible="{Binding StatusMessage, Converter={StaticResource StringToBoolConverter}}">
+                    <Label Text="{Binding StatusMessage}"
+                           TextColor="{StaticResource StatusRed}"
+                           FontSize="13"
+                           HorizontalOptions="Center" />
+                </Border>
+
+                <!-- Boşluk doldurucu (hata yokken) -->
+                <BoxView HeightRequest="20"
+                         BackgroundColor="Transparent"
+                         IsVisible="{Binding StatusMessage, Converter={StaticResource InvertBoolConverter}}" />
+
+                <!-- GİRİŞ YAP Butonu (Gold Gradient efekti) -->
+                <Border StrokeShape="RoundRectangle 14"
+                        BackgroundColor="{StaticResource Gold}"
+                        Stroke="Transparent"
+                        Padding="0"
+                        HeightRequest="52"
+                        IsEnabled="{Binding IsBusy, Converter={StaticResource InvertBoolConverter}}">
+                    <Button Text="GİRİŞ YAP"
+                            Command="{Binding LoginCommand}"
+                            BackgroundColor="Transparent"
+                            TextColor="#0A0F1E"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            CharacterSpacing="1.5"
+                            BorderWidth="0"
+                            HeightRequest="52"
+                            CornerRadius="14" />
+                </Border>
+
+                <!-- Loading indikatör -->
+                <ActivityIndicator IsRunning="{Binding IsBusy}"
+                                   IsVisible="{Binding IsBusy}"
+                                   Color="{StaticResource Gold}"
+                                   HorizontalOptions="Center"
+                                   Margin="0,16,0,0" />
+
+                <!-- Alt bilgi -->
+                <Label Text="Taksi Filo Yönetim Sistemi"
+                       FontSize="12"
+                       TextColor="{StaticResource TextMuted}"
+                       HorizontalOptions="Center"
+                       Margin="0,40,0,0" />
+
+            </VerticalStackLayout>
+        </Grid>
+
+    </Grid>
+</ContentPage>

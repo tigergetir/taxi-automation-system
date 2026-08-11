@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:TaxiManagement.Maui.ViewModels"
+             x:Class="TaxiManagement.Maui.Views.DriverDashboardPage"
+             Title=""
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BgPrimary}">
+
+    <ContentPage.BindingContext>
+        <vm:DriverDashboardViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <!-- ÜSTTÜK BAR -->
+        <Border Grid.Row="0"
+                BackgroundColor="{StaticResource BgCard}"
+                Stroke="{StaticResource BorderPrimary}"
+                StrokeThickness="0,0,0,1"
+                StrokeShape="Rectangle"
+                Padding="24,18">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <!-- Logo + İsim -->
+                <Border Grid.Column="0"
+                        StrokeShape="RoundRectangle 12"
+                        BackgroundColor="#FFB80020"
+                        Stroke="#FFB80040"
+                        Padding="14"
+                        WidthRequest="52" HeightRequest="52"
+                        VerticalOptions="Center">
+                    <Label Text="🚖" FontSize="22" HorizontalOptions="Center" VerticalOptions="Center" />
+                </Border>
+
+                <VerticalStackLayout Grid.Column="1" Spacing="2" VerticalOptions="Center" Margin="16,0,0,0">
+                    <Label Text="{Binding DriverName, StringFormat='Hoş geldiniz, {0}'}"
+                           FontSize="20" FontAttributes="Bold" TextColor="{StaticResource TextPrimary}" />
+                    <Label Text="{Binding CurrentDate}"
+                           FontSize="13" TextColor="{StaticResource TextMuted}" />
+                </VerticalStackLayout>
+
+                <!-- Çıkış Butonu -->
+                <Border Grid.Column="2"
+                        StrokeShape="RoundRectangle 8"
+                        BackgroundColor="{StaticResource BgCardHover}"
+                        Stroke="{StaticResource BorderPrimary}"
+                        VerticalOptions="Center">
+                    <Button Text="🚪 Çıkış"
+                            Command="{Binding LogoutCommand}"
+                            BackgroundColor="Transparent"
+                            TextColor="{StaticResource TextSecondary}"
+                            FontSize="13" HeightRequest="40" Padding="16,0" />
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- ANA İÇERİK -->
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="20" Padding="24">
+
+                <!-- YÜKLENİYOR GÖSTERGESİ -->
+                <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}"
+                                   Color="{StaticResource Gold}" HorizontalOptions="Center"
+                                   Margin="0,20,0,0" />
+
+                <!-- VARDİYA KARTI -->
+                <Border StrokeShape="RoundRectangle 16"
+                        BackgroundColor="{StaticResource BgCard}"
+                        Stroke="{StaticResource BorderPrimary}"
+                        StrokeThickness="1"
+                        Padding="24,20"
+                        IsVisible="{Binding HasShift}">
+                    <VerticalStackLayout Spacing="16">
+
+                        <!-- Vardiya Başlığı -->
+                        <HorizontalStackLayout Spacing="12">
+                            <Border StrokeShape="RoundRectangle 10"
+                                    BackgroundColor="#10B98115"
+                                    Stroke="#10B98140"
+                                    Padding="12">
+                                <Label Text="📋" FontSize="24" />
+                            </Border>
+                            <VerticalStackLayout VerticalOptions="Center" Spacing="4">
+                                <Label Text="Bugünkü Vardiyam"
+                                       FontSize="18" FontAttributes="Bold"
+                                       TextColor="{StaticResource TextPrimary}" />
+                                <Label Text="{Binding TodayShift.ShiftDate, StringFormat='{0:dd MMMM yyyy}'}"
+                                       FontSize="13" TextColor="{StaticResource TextMuted}" />
+                            </VerticalStackLayout>
+                        </HorizontalStackLayout>
+
+                        <BoxView HeightRequest="1" BackgroundColor="{StaticResource BorderPrimary}" />
+
+                        <!-- Araç Bilgisi -->
+                        <Border StrokeShape="RoundRectangle 10"
+                                BackgroundColor="#00D4FF08"
+                                Stroke="{StaticResource BorderPrimary}"
+                                Padding="16,12">
+                            <Grid ColumnDefinitions="Auto,*" ColumnSpacing="14">
+                                <Label Grid.Column="0" Text="🚕" FontSize="28" VerticalOptions="Center" />
+                                <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                    <Label Text="Araç Plakanız" FontSize="12"
+                                           TextColor="{StaticResource TextMuted}" FontAttributes="Bold" />
+                                    <Label Text="{Binding TodayShift.Taxi.PlateNumber}"
+                                           FontSize="20" FontAttributes="Bold"
+                                           TextColor="{StaticResource Gold}" />
+                                </VerticalStackLayout>
+                            </Grid>
+                        </Border>
+
+                        <!-- Saat Bilgisi -->
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                            <Border Grid.Column="0" StrokeShape="RoundRectangle 10"
+                                    BackgroundColor="{StaticResource BgInput}"
+                                    Stroke="{StaticResource BorderPrimary}" Padding="16,12">
+                                <VerticalStackLayout Spacing="4">
+                                    <Label Text="⏰ Başlangıç" FontSize="12" TextColor="{StaticResource TextMuted}" />
+                                    <Label Text="{Binding TodayShift.StartTime, StringFormat='{0:hh\\:mm}'}"
+                                           FontSize="18" FontAttributes="Bold" TextColor="{StaticResource TextPrimary}" />
+                                </VerticalStackLayout>
+                            </Border>
+                            <Border Grid.Column="1" StrokeShape="RoundRectangle 10"
+                                    BackgroundColor="{StaticResource BgInput}"
+                                    Stroke="{StaticResource BorderPrimary}" Padding="16,12">
+                                <VerticalStackLayout Spacing="4">
+                                    <Label Text="⏰ Bitiş" FontSize="12" TextColor="{StaticResource TextMuted}" />
+                                    <Label Text="{Binding TodayShift.EndTime, StringFormat='{0:hh\\:mm}'}"
+                                           FontSize="18" FontAttributes="Bold" TextColor="{StaticResource TextPrimary}" />
+                                </VerticalStackLayout>
+                            </Border>
+                        </Grid>
+
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- KAZANÇ / YAKIT GİRİŞ KARTI -->
+                <Border StrokeShape="RoundRectangle 16"
+                        BackgroundColor="{StaticResource BgCard}"
+                        Stroke="{StaticResource BorderPrimary}"
+                        StrokeThickness="1"
+                        Padding="24,20"
+                        IsVisible="{Binding HasShift}">
+                    <VerticalStackLayout Spacing="16">
+
+                        <Label Text="💰 Günlük Rapor Girişi"
+                               FontSize="18" FontAttributes="Bold"
+                               TextColor="{StaticResource TextPrimary}" />
+                        <Label Text="Bugünkü kazancınızı ve yakıt giderinizi girin"
+                               FontSize="13" TextColor="{StaticResource TextMuted}" />
+
+                        <BoxView HeightRequest="1" BackgroundColor="{StaticResource BorderPrimary}" />
+
+                        <!-- Kazanç -->
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="💵  Toplam Kazanç (₺)"
+                                   FontSize="13" FontAttributes="Bold"
+                                   TextColor="{StaticResource TextSecondary}" />
+                            <Border StrokeShape="RoundRectangle 12"
+                                    BackgroundColor="#10B98112"
+                                    Stroke="#10B98150" StrokeThickness="1.5"
+                                    Padding="18,6">
+                                <Entry Text="{Binding IncomeText}"
+                                       Keyboard="Numeric"
+                                       Placeholder="0.00"
+                                       PlaceholderColor="{StaticResource TextMuted}"
+                                       TextColor="{StaticResource StatusGreen}"
+                                       BackgroundColor="Transparent"
+                                       FontSize="24" FontAttributes="Bold"
+                                       HeightRequest="56" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <!-- Yakıt -->
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="⛽  Yakıt Gideri (₺)"
+                                   FontSize="13" FontAttributes="Bold"
+                                   TextColor="{StaticResource TextSecondary}" />
+                            <Border StrokeShape="RoundRectangle 12"
+                                    BackgroundColor="#EF444412"
+                                    Stroke="#EF444450" StrokeThickness="1.5"
+                                    Padding="18,6">
+                                <Entry Text="{Binding FuelText}"
+                                       Keyboard="Numeric"
+                                       Placeholder="0.00"
+                                       PlaceholderColor="{StaticResource TextMuted}"
+                                       TextColor="{StaticResource StatusRed}"
+                                       BackgroundColor="Transparent"
+                                       FontSize="24" FontAttributes="Bold"
+                                       HeightRequest="56" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <!-- Durum Mesajı -->
+                        <Border StrokeShape="RoundRectangle 8" Padding="12,8"
+                                IsVisible="{Binding StatusMessage, Converter={StaticResource StringToBoolConverter}}"
+                                BackgroundColor="#10B98115">
+                            <Label Text="{Binding StatusMessage}"
+                                   TextColor="{StaticResource TextPrimary}"
+                                   FontSize="14" HorizontalOptions="Center"
+                                   HorizontalTextAlignment="Center" />
+                        </Border>
+
+                        <!-- KAYDET BUTONU -->
+                        <Border StrokeShape="RoundRectangle 14"
+                                BackgroundColor="{StaticResource Gold}"
+                                Stroke="Transparent"
+                                IsEnabled="{Binding IsBusy, Converter={StaticResource InvertBoolConverter}}">
+                            <Button Text="✅ KAYDET"
+                                    Command="{Binding SaveReportCommand}"
+                                    BackgroundColor="Transparent"
+                                    TextColor="#0A0F1E"
+                                    FontAttributes="Bold"
+                                    FontSize="17"
+                                    HeightRequest="56"
+                                    CharacterSpacing="1" />
+                        </Border>
+
+                        <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}"
+                                           Color="{StaticResource Gold}" HorizontalOptions="Center" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- VARDİYA YOK DURUMU -->
+                <Border StrokeShape="RoundRectangle 16"
+                        BackgroundColor="{StaticResource BgCard}"
+                        Stroke="{StaticResource BorderPrimary}"
+                        Padding="40,48"
+                        IsVisible="{Binding HasShift, Converter={StaticResource InvertBoolConverter}}">
+                    <VerticalStackLayout HorizontalOptions="Center" Spacing="16">
+                        <Label Text="📋" FontSize="64" HorizontalOptions="Center" />
+                        <Label Text="Bugün için atanmış vardiye yok"
+                               FontSize="17" FontAttributes="Bold"
+                               TextColor="{StaticResource TextPrimary}"
+                               HorizontalOptions="Center" HorizontalTextAlignment="Center" />
+                        <Label Text="Admin tarafından vardiya atandığında burada görünecek"
+                               FontSize="13" TextColor="{StaticResource TextMuted}"
+                               HorizontalOptions="Center" HorizontalTextAlignment="Center" />
+                        <Border StrokeShape="RoundRectangle 10"
+                                BackgroundColor="{StaticResource BgInput}"
+                                Stroke="{StaticResource BorderPrimary}"
+                                Margin="0,8,0,0">
+                            <Button Text="🔄 Yenile"
+                                    Command="{Binding LoadTodayShiftCommand}"
+                                    BackgroundColor="Transparent"
+                                    TextColor="{StaticResource Gold}"
+                                    FontAttributes="Bold"
+                                    FontSize="15" HeightRequest="48" />
+                        </Border>
+                    </VerticalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- ALT BAR -->
+        <Border Grid.Row="2" BackgroundColor="{StaticResource BgCard}"
+                Stroke="{StaticResource BorderPrimary}"
+                StrokeThickness="1,0,0,0" StrokeShape="Rectangle"
+                Padding="24,14">
+            <Label Text="TaxiFleet Pro — Şoför Paneli"
+                   TextColor="{StaticResource TextMuted}"
+                   FontSize="13" HorizontalOptions="Center" />
+        </Border>
+    </Grid>
+</ContentPage>

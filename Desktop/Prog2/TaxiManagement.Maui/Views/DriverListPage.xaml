@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:TaxiManagement.Maui.ViewModels"
+             x:Class="TaxiManagement.Maui.Views.DriverListPage"
+             Title="Şoförler"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="#0A0F1E">
+
+    <ContentPage.BindingContext>
+        <vm:DriverListViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="Auto, *">
+        <!-- HEADER -->
+        <Border Grid.Row="0" BackgroundColor="#111827" Padding="24,18" StrokeThickness="0">
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Grid.Column="0" Spacing="4">
+                    <Label Text="👤 Şoför Yönetimi" FontSize="22" FontAttributes="Bold" TextColor="White" />
+                    <Label Text="Sürücülerinizi görüntüleyin ve yönetin" FontSize="13" TextColor="#9CA3AF" />
+                </VerticalStackLayout>
+                
+                <Button Grid.Column="1" Text="＋ Yeni Şoför" Command="{Binding AddDriverCommand}" 
+                        BackgroundColor="#FACC15" TextColor="Black" FontAttributes="Bold" CornerRadius="8" Padding="16,0" />
+            </Grid>
+        </Border>
+
+        <!-- CONTENT -->
+        <Grid Grid.Row="1" RowDefinitions="Auto,*">
+            
+            <!-- FILTER -->
+            <Border Grid.Row="0" Margin="20,16,20,0" Padding="16" BackgroundColor="#111827" StrokeThickness="0">
+                <Grid ColumnDefinitions="*,*,Auto,Auto,Auto" ColumnSpacing="12">
+                    <Entry Grid.Column="0" Placeholder="Ad / Soyad ara..." Text="{Binding FilterName}" BackgroundColor="#1F2937" TextColor="White" />
+                    <Entry Grid.Column="1" Placeholder="Ehliyet No ara..." Text="{Binding FilterLicense}" BackgroundColor="#1F2937" TextColor="White" />
+                    
+                    <HorizontalStackLayout Grid.Column="2" Spacing="8" VerticalOptions="Center">
+                        <CheckBox IsChecked="{Binding FilterActiveOnly}" Color="#FACC15" />
+                        <Label Text="Sadece Aktif" TextColor="#9CA3AF" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+
+                    <Button Grid.Column="3" Text="Filtrele" Command="{Binding ApplyFilterCommand}" BackgroundColor="#FACC15" TextColor="Black" FontAttributes="Bold" />
+                    <Button Grid.Column="4" Text="Temizle" Command="{Binding ClearFilterCommand}" BackgroundColor="#374151" TextColor="White" />
+                </Grid>
+            </Border>
+
+            <!-- LIST -->
+            <CollectionView Grid.Row="1" ItemsSource="{Binding Drivers}" Margin="20,16,20,20">
+                <CollectionView.EmptyView>
+                    <Label Text="Henüz şoför bulunmuyor." TextColor="#9CA3AF" HorizontalOptions="Center" VerticalOptions="Center" Margin="0,50,0,0" />
+                </CollectionView.EmptyView>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border BackgroundColor="#111827" Padding="16" Margin="0,0,0,10" StrokeThickness="0">
+                            <Grid ColumnDefinitions="*,Auto,Auto">
+                                <VerticalStackLayout Grid.Column="0">
+                                    <Label Text="{Binding FullName}" FontSize="18" FontAttributes="Bold" TextColor="White" />
+                                    <HorizontalStackLayout Spacing="16">
+                                        <Label Text="{Binding PhoneNumber, StringFormat='📞 {0}'}" TextColor="#9CA3AF" />
+                                        <Label Text="{Binding LicenseNumber, StringFormat='🪪 {0}'}" TextColor="#9CA3AF" />
+                                    </HorizontalStackLayout>
+                                </VerticalStackLayout>
+                                
+                                <Button Grid.Column="1" Text="✏" Command="{Binding Source={RelativeSource AncestorType={x:Type vm:DriverListViewModel}}, Path=EditDriverCommand}" CommandParameter="{Binding .}" BackgroundColor="Transparent" TextColor="#3B82F6" FontSize="18" WidthRequest="40" HeightRequest="40" Margin="0,0,8,0" />
+                                <Button Grid.Column="2" Text="🗑" Command="{Binding Source={RelativeSource AncestorType={x:Type vm:DriverListViewModel}}, Path=DeleteDriverCommand}" CommandParameter="{Binding .}" BackgroundColor="Transparent" TextColor="#EF4444" FontSize="18" WidthRequest="40" HeightRequest="40" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </Grid>
+    </Grid>
+</ContentPage>

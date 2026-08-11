@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:TaxiManagement.Maui.ViewModels"
+             x:Class="TaxiManagement.Maui.Views.AddDriverPage"
+             Title="{Binding Title}"
+             BackgroundColor="{StaticResource BgPrimary}">
+
+    <ContentPage.BindingContext>
+        <vm:AddDriverViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30">
+            
+            <Label Text="Yeni Şoför Bilgileri"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource Gold}"
+                   Margin="0,0,0,10" />
+
+            <!-- Ad -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Ad *" TextColor="{StaticResource TextSecondary}" FontSize="14" FontAttributes="Bold" />
+                <Border StrokeShape="RoundRectangle 8" BackgroundColor="{StaticResource BgInput}" Stroke="{StaticResource BorderPrimary}" StrokeThickness="1" Padding="15,0">
+                    <Entry Text="{Binding FirstName}" Placeholder="Örn: Ali" TextColor="{StaticResource TextPrimary}" PlaceholderColor="{StaticResource TextMuted}" BackgroundColor="Transparent" />
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Soyad -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Soyad *" TextColor="{StaticResource TextSecondary}" FontSize="14" FontAttributes="Bold" />
+                <Border StrokeShape="RoundRectangle 8" BackgroundColor="{StaticResource BgInput}" Stroke="{StaticResource BorderPrimary}" StrokeThickness="1" Padding="15,0">
+                    <Entry Text="{Binding LastName}" Placeholder="Örn: Yılmaz" TextColor="{StaticResource TextPrimary}" PlaceholderColor="{StaticResource TextMuted}" BackgroundColor="Transparent" />
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Telefon -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Telefon Numarası *" TextColor="{StaticResource TextSecondary}" FontSize="14" FontAttributes="Bold" />
+                <Border StrokeShape="RoundRectangle 8" BackgroundColor="{StaticResource BgInput}" Stroke="{StaticResource BorderPrimary}" StrokeThickness="1" Padding="15,0">
+                    <Entry Text="{Binding PhoneNumber}" Keyboard="Telephone" Placeholder="Örn: 0555 555 5555" TextColor="{StaticResource TextPrimary}" PlaceholderColor="{StaticResource TextMuted}" BackgroundColor="Transparent" />
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Ehliyet Numarası -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Ehliyet Numarası *" TextColor="{StaticResource TextSecondary}" FontSize="14" FontAttributes="Bold" />
+                <Border StrokeShape="RoundRectangle 8" BackgroundColor="{StaticResource BgInput}" Stroke="{StaticResource BorderPrimary}" StrokeThickness="1" Padding="15,0">
+                    <Entry Text="{Binding LicenseNumber}" Placeholder="Örn: 123456" TextColor="{StaticResource TextPrimary}" PlaceholderColor="{StaticResource TextMuted}" BackgroundColor="Transparent" />
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Hata Mesajı -->
+            <Border StrokeShape="RoundRectangle 8" BackgroundColor="#EF444420" Stroke="#EF444440" StrokeThickness="1" Padding="12,8"
+                    IsVisible="{Binding StatusMessage, Converter={StaticResource StringToBoolConverter}}">
+                <Label Text="{Binding StatusMessage}" TextColor="{StaticResource StatusRed}" FontSize="13" HorizontalOptions="Center" />
+            </Border>
+
+            <!-- Butonlar -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="15" Margin="0,20,0,0">
+                <Button Grid.Column="0" Text="İPTAL" Command="{Binding CancelCommand}" BackgroundColor="{StaticResource BgSecondary}" TextColor="{StaticResource TextPrimary}" CornerRadius="8" HeightRequest="48" FontAttributes="Bold" />
+                <Button Grid.Column="1" Text="KAYDET" Command="{Binding SaveCommand}" BackgroundColor="{StaticResource Gold}" TextColor="#0A0F1E" CornerRadius="8" HeightRequest="48" FontAttributes="Bold" />
+            </Grid>
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" Color="{StaticResource Gold}" HorizontalOptions="Center" Margin="0,10,0,0" />
+            
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
